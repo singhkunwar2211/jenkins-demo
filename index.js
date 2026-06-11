@@ -4,7 +4,7 @@ const port = 3000;
 const server = http.createServer((req, res) => {
   res.statusCode = 200;
   res.setHeader("Content-Type", "text/plain");
-  res.end("Hello World! Jenkins CI/CD is working.\n");
+  res.end("Hello from my automated pipeline! Jenkins CI/CD is working.\n");
 });
 
 server.listen(port, () => {
