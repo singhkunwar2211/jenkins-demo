@@ -2,7 +2,7 @@ pipeline {
     agent any
     
     environment {
-        SERVER_IP = "13.203.210.238" 
+        SERVER_IP = "13.204.82.229" 
         SSH_CRED_ID = "deploy-ssh-key" 
         APP_DIR = "/var/www/my-app"
     }
